@@ -1,14 +1,27 @@
 ```
 
-:::::::..  .,:::::::::      .::..        :   ::: .::::::.   .,-:::::   ::   .:   :::.
-;;;;``;;;; ;;;;''''';;,   ,;;;' ;;,.    ;;;  ;;;;;;`    ` ,;;;'````'  ,;;   ;;,  ;;`;;
- [[[,/[[['  [[cccc  \[[  .[[/   [[[[, ,[[[[, [[['[==/[[[[,[[[        ,[[[,,,[[[ ,[[ '[[,
- $$$c    $""""   Y$c.$"    $$$$"$$ $$  '''    $$        "$$"""$$c$$cc$$c
- 888b "88bo,888oo,__  Y88P      888 Y88" 888o888 88b    dP`88bo,__,o, 888   "88o888   888,
- MMMM   "W" """"YUMMM  MP       MMM  M'  "MMMMMM  "YMmMY"   "YUMMMMMP"MMM    YMMYMM   ""`
+                                                                                     *
+                                                       *                           **
+                       **                             ***                          **
+                       **                              *                           **
+***  ****               **    ***                               ****               **
+ **** **** *    ***      **    ***  *** **** ****    ***       * **** *    ****    **  ***      ****
+  **   ****    * ***     **     ***  *** **** ***  *  ***     **  ****    * ***  * ** * ***    * ***  *
+  **          *   ***    **      **   **  **** ****    **    ****        *   ****  ***   ***  *   ****
+  **         **    ***   **      **   **   **   **     **      ***      **         **     ** **    **
+  **         ********    **      **   **   **   **     **        ***    **         **     ** **    **
+  **         *******     **      **   **   **   **     **          ***  **         **     ** **    **
+  **         **          **      *    **   **   **     **     ****  **  **         **     ** **    **
+  ***        ****    *    *******     **   **   **     **    * **** *   ***     *  **     ** **    **
+   ***        *******      *****      ***  ***  ***    *** *    ****     *******   **     **  ***** **
+               *****                   ***  ***  ***    ***               *****     **    **   ***   **
+                                                                                          *
+                                                                                         *
+                                                                                        *
+                                                                                       *
 
 
-Updated: 12/21/2026, 7:44:02 PM UTC
+Updated: 12/21/2026, 7:44:59 PM UTC
 ```
 
 ![GitHub User's stars](https://img.shields.io/github/stars/revmischa?style=for-the-badge&logoColor=white&color=1CA2F1&logo=github)
@@ -28,14 +41,10 @@ Updated: 12/21/2026, 7:44:02 PM UTC
 
 # 📩 Latest [Blog Posts](https://spiegelmock.com)
 <!-- BLOG-POST-LIST:START -->
-- [Embedded Project: Lightbulb Controller](https://spiegelmock.com/2024/09/29/embedded-project-lightbulb-controller/)
-- [A Balanced Look at GraphQL](https://spiegelmock.com/2024/09/29/a-balanced-look-at-graphql/)
-- [Updates in the JS ecosystem around the recently-released Node 22 and V8](https://spiegelmock.com/2024/05/29/updates-in-the-js-ecosystem-around-the-recently-released-node-22-and-v8/)
-- [Will We Still Need Programmers?](https://spiegelmock.com/2024/04/07/will-we-still-need-programmers/)
-- [Mastering JavaScript Tree-Shaking](https://spiegelmock.com/2023/04/02/mastering-javascript-tree-shaking/)
 <!-- BLOG-POST-LIST:END -->
 
 # 📺 Latest [Talks](https://github.com/revmischa/talks)
+- [Containment or defense: a debate on securing agents in production](https://www.youtube.com/watch?v=z31-xeo2hAE)
 - [Building A Real-World IoT Application From Start to Finish With AWS](https://www.youtube.com/watch?v=vJ4Gjn0Bmi0)
 - [Serverless Application Architecture](https://www.youtube.com/watch?v=rXPwLZJ9l2M)
 - [Intro to AWS Lambda](https://www.youtube.com/watch?v=bGzty_IUDP0)
